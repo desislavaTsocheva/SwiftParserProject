@@ -1,0 +1,156 @@
+2026-06-04 18:43:06.356 +03:00 [INF] Базата данни е инициализирана успешно.
+2026-06-04 18:43:06.505 +03:00 [INF] Now listening on: http://localhost:5093
+2026-06-04 18:43:06.511 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 18:43:06.512 +03:00 [INF] Hosting environment: Development
+2026-06-04 18:43:06.513 +03:00 [INF] Content root path: C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp
+2026-06-04 18:43:10.981 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/v1 - null null
+2026-06-04 18:43:11.096 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 18:43:11.579 +03:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-06-04 18:43:11.601 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 18:43:11.624 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/v1 - 200 624 text/html 647.4079ms
+2026-06-04 18:43:11.625 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - null null
+2026-06-04 18:43:11.651 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - null null
+2026-06-04 18:43:11.670 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 18:43:11.675 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 18:43:11.702 +03:00 [INF] Sending file with download name ''.
+2026-06-04 18:43:11.702 +03:00 [INF] Sending file with download name ''.
+2026-06-04 18:43:11.724 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 18:43:11.737 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - 200 1111 text/javascript 112.3286ms
+2026-06-04 18:43:11.798 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 18:43:11.814 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - 200 1012335 text/javascript 162.8343ms
+2026-06-04 18:43:12.185 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/openapi/v1.json - null null
+2026-06-04 18:43:12.214 +03:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 18:43:12.390 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - null null
+2026-06-04 18:43:12.436 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 18:43:12.446 +03:00 [INF] Sending file with download name ''.
+2026-06-04 18:43:12.453 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 18:43:12.458 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - 200 533 image/svg+xml 68.4026ms
+2026-06-04 18:43:12.591 +03:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 18:43:12.604 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/openapi/v1.json - 200 null application/json;charset=utf-8 419.2668ms
+2026-06-04 18:43:20.805 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5093/api/Swift/upload - multipart/form-data; boundary=----WebKitFormBoundaryBfzAR5WE7bYWCWAb 653
+2026-06-04 18:43:20.843 +03:00 [INF] Executing endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 18:43:20.932 +03:00 [INF] Route matched with {action = "UploadSwiftFile", controller = "Swift"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UploadSwiftFile(Microsoft.AspNetCore.Http.IFormFile) on controller SwiftParserApp.Controllers.SwiftController (SwiftParserApp).
+2026-06-04 18:43:21.019 +03:00 [INF] Обработка на файл: EXAMPLE.txt
+2026-06-04 18:43:21.087 +03:00 [INF] Успешно обработено и записано Swift съобщение: 160216270075956
+2026-06-04 18:43:21.109 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[SwiftParserApp.Models.Transaction, SwiftParserApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-04 18:43:21.157 +03:00 [INF] Executed action SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp) in 196.8965ms
+2026-06-04 18:43:21.166 +03:00 [INF] Executed endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 18:43:21.178 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5093/api/Swift/upload - 200 null application/json; charset=utf-8 372.7492ms
+2026-06-04 18:49:23.065 +03:00 [INF] Базата данни е инициализирана успешно.
+2026-06-04 18:49:23.223 +03:00 [INF] Now listening on: http://localhost:5093
+2026-06-04 18:49:23.229 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 18:49:23.230 +03:00 [INF] Hosting environment: Development
+2026-06-04 18:49:23.231 +03:00 [INF] Content root path: C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp
+2026-06-04 18:49:26.417 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/v1 - null null
+2026-06-04 18:49:26.535 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 18:49:26.982 +03:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-06-04 18:49:27.012 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 18:49:27.025 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/v1 - 200 624 text/html 613.5177ms
+2026-06-04 18:49:27.037 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - null null
+2026-06-04 18:49:27.057 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - null null
+2026-06-04 18:49:27.074 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 18:49:27.078 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 18:49:27.099 +03:00 [INF] Sending file with download name ''.
+2026-06-04 18:49:27.099 +03:00 [INF] Sending file with download name ''.
+2026-06-04 18:49:27.115 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 18:49:27.122 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - 200 1111 text/javascript 87.2172ms
+2026-06-04 18:49:27.152 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 18:49:27.161 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - 200 1012335 text/javascript 103.8423ms
+2026-06-04 18:49:27.497 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/openapi/v1.json - null null
+2026-06-04 18:49:27.526 +03:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 18:49:27.599 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - null null
+2026-06-04 18:49:27.624 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 18:49:27.638 +03:00 [INF] Sending file with download name ''.
+2026-06-04 18:49:27.646 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 18:49:27.655 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - 200 533 image/svg+xml 55.6725ms
+2026-06-04 18:49:27.892 +03:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 18:49:27.904 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/openapi/v1.json - 200 null application/json;charset=utf-8 407.1738ms
+2026-06-04 18:51:46.452 +03:00 [INF] Application is shutting down...
+2026-06-04 18:51:51.190 +03:00 [INF] Базата данни е инициализирана успешно.
+2026-06-04 18:51:51.362 +03:00 [INF] Now listening on: http://localhost:5093
+2026-06-04 18:51:51.368 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 18:51:51.370 +03:00 [INF] Hosting environment: Development
+2026-06-04 18:51:51.372 +03:00 [INF] Content root path: C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp
+2026-06-04 18:52:02.800 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/v1 - null null
+2026-06-04 18:52:02.911 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 18:52:03.378 +03:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-06-04 18:52:03.395 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 18:52:03.412 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/v1 - 200 624 text/html 623.2536ms
+2026-06-04 18:52:03.425 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - null null
+2026-06-04 18:52:03.447 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - null null
+2026-06-04 18:52:03.468 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 18:52:03.475 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 18:52:03.518 +03:00 [INF] Sending file with download name ''.
+2026-06-04 18:52:03.518 +03:00 [INF] Sending file with download name ''.
+2026-06-04 18:52:03.548 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 18:52:03.564 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - 200 1111 text/javascript 143.4447ms
+2026-06-04 18:52:03.599 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 18:52:03.611 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - 200 1012335 text/javascript 163.8612ms
+2026-06-04 18:52:03.674 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/openapi/v1.json - null null
+2026-06-04 18:52:03.700 +03:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 18:52:03.778 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - null null
+2026-06-04 18:52:03.794 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 18:52:03.804 +03:00 [INF] Sending file with download name ''.
+2026-06-04 18:52:03.814 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 18:52:03.823 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - 200 533 image/svg+xml 44.7901ms
+2026-06-04 18:52:04.055 +03:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 18:52:04.064 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/openapi/v1.json - 200 null application/json;charset=utf-8 389.8124ms
+2026-06-04 18:54:40.159 +03:00 [INF] Application is shutting down...
+2026-06-04 18:54:46.111 +03:00 [INF] Базата данни е инициализирана успешно.
+2026-06-04 18:54:46.276 +03:00 [INF] Now listening on: http://localhost:5093
+2026-06-04 18:54:46.282 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 18:54:46.283 +03:00 [INF] Hosting environment: Development
+2026-06-04 18:54:46.285 +03:00 [INF] Content root path: C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp
+2026-06-04 18:55:05.161 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/v1 - null null
+2026-06-04 18:55:05.301 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 18:55:05.775 +03:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-06-04 18:55:05.810 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 18:55:05.836 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/v1 - 200 624 text/html 680.4758ms
+2026-06-04 18:55:05.858 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - null null
+2026-06-04 18:55:05.891 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - null null
+2026-06-04 18:55:05.944 +03:00 [INF] CORS policy execution successful.
+2026-06-04 18:55:05.960 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 18:55:05.960 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 18:55:06.002 +03:00 [INF] Sending file with download name ''.
+2026-06-04 18:55:06.002 +03:00 [INF] Sending file with download name ''.
+2026-06-04 18:55:06.039 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 18:55:06.058 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - 200 1111 text/javascript 205.3713ms
+2026-06-04 18:55:06.106 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 18:55:06.130 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - 200 1012335 text/javascript 239.0244ms
+2026-06-04 18:55:06.460 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/openapi/v1.json - null null
+2026-06-04 18:55:06.496 +03:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 18:55:06.599 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - null null
+2026-06-04 18:55:06.621 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 18:55:06.635 +03:00 [INF] Sending file with download name ''.
+2026-06-04 18:55:06.647 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 18:55:06.657 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - 200 533 image/svg+xml 57.4272ms
+2026-06-04 18:55:06.901 +03:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 18:55:06.911 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/openapi/v1.json - 200 null application/json;charset=utf-8 450.5156ms
+2026-06-04 18:55:14.920 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/index.html - null null
+2026-06-04 18:55:14.952 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/index.html - 404 0 null 32.169ms
+2026-06-04 18:55:14.985 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5093/index.html, Response status code: 404
+2026-06-04 18:57:48.650 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/api/Swift/history - null null
+2026-06-04 18:57:48.675 +03:00 [INF] CORS policy execution successful.
+2026-06-04 18:57:48.686 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/api/Swift/history - 404 0 null 36.3794ms
+2026-06-04 18:57:48.721 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5093/api/Swift/history, Response status code: 404
+2026-06-04 18:57:50.002 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/api/Swift/history - null null
+2026-06-04 18:57:50.043 +03:00 [INF] CORS policy execution successful.
+2026-06-04 18:57:50.054 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/api/Swift/history - 404 0 null 51.43ms
+2026-06-04 18:57:50.099 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5093/api/Swift/history, Response status code: 404
+2026-06-04 18:57:50.434 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/api/Swift/history - null null
+2026-06-04 18:57:50.469 +03:00 [INF] CORS policy execution successful.
+2026-06-04 18:57:50.484 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/api/Swift/history - 404 0 null 50.1525ms
+2026-06-04 18:57:50.524 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5093/api/Swift/history, Response status code: 404
+2026-06-04 18:57:50.544 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/api/Swift/history - null null
+2026-06-04 18:57:50.562 +03:00 [INF] CORS policy execution successful.
+2026-06-04 18:57:50.569 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/api/Swift/history - 404 0 null 24.7261ms
+2026-06-04 18:57:50.588 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5093/api/Swift/history, Response status code: 404
+2026-06-04 18:58:17.151 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5093/api/Swift/upload - null null
+2026-06-04 18:58:17.195 +03:00 [INF] CORS policy execution successful.
+2026-06-04 18:58:17.210 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5093/api/Swift/upload - 204 null null 59.0868ms
+2026-06-04 18:58:17.262 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5093/api/Swift/upload - application/json 470
+2026-06-04 18:58:17.303 +03:00 [INF] CORS policy execution successful.
+2026-06-04 18:58:17.320 +03:00 [INF] Executing endpoint '415 HTTP Unsupported Media Type'
+2026-06-04 18:58:17.344 +03:00 [INF] Executed endpoint '415 HTTP Unsupported Media Type'
+2026-06-04 18:58:17.367 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5093/api/Swift/upload - 415 0 null 104.7698ms
+2026-06-04 18:58:23.904 +03:00 [INF] Application is shutting down...

@@ -1,0 +1,414 @@
+2026-06-04 18:58:29.673 +03:00 [INF] Базата данни е инициализирана успешно.
+2026-06-04 18:58:29.833 +03:00 [INF] Now listening on: http://localhost:5093
+2026-06-04 18:58:29.838 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 18:58:29.840 +03:00 [INF] Hosting environment: Development
+2026-06-04 18:58:29.841 +03:00 [INF] Content root path: C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp
+2026-06-04 18:58:37.342 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5093/api/Swift/upload - null null
+2026-06-04 18:58:37.464 +03:00 [INF] CORS policy execution successful.
+2026-06-04 18:58:37.490 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5093/api/Swift/upload - 204 null null 150.3441ms
+2026-06-04 18:58:37.524 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5093/api/Swift/upload - application/json 470
+2026-06-04 18:58:37.549 +03:00 [INF] CORS policy execution successful.
+2026-06-04 18:58:37.562 +03:00 [INF] Executing endpoint '415 HTTP Unsupported Media Type'
+2026-06-04 18:58:37.570 +03:00 [INF] Executed endpoint '415 HTTP Unsupported Media Type'
+2026-06-04 18:58:37.582 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5093/api/Swift/upload - 415 0 null 59.9849ms
+2026-06-04 18:59:08.960 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/v1 - null null
+2026-06-04 18:59:08.979 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 18:59:09.468 +03:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-06-04 18:59:09.491 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 18:59:09.505 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - null null
+2026-06-04 18:59:09.507 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/v1 - 200 624 text/html 547.6922ms
+2026-06-04 18:59:09.533 +03:00 [INF] CORS policy execution successful.
+2026-06-04 18:59:09.549 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - null null
+2026-06-04 18:59:09.555 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 18:59:09.570 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 18:59:09.594 +03:00 [INF] Sending file with download name ''.
+2026-06-04 18:59:09.594 +03:00 [INF] Sending file with download name ''.
+2026-06-04 18:59:09.613 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 18:59:09.621 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - 200 1111 text/javascript 115.7187ms
+2026-06-04 18:59:09.663 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 18:59:09.673 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - 200 1012335 text/javascript 123.5583ms
+2026-06-04 18:59:10.007 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/openapi/v1.json - null null
+2026-06-04 18:59:10.028 +03:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 18:59:10.342 +03:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 18:59:10.361 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/openapi/v1.json - 200 null application/json;charset=utf-8 353.7587ms
+2026-06-04 18:59:16.976 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5093/api/Swift/upload - multipart/form-data; boundary=----WebKitFormBoundaryochxddg9PNJPpzlp 144
+2026-06-04 18:59:16.994 +03:00 [INF] CORS policy execution successful.
+2026-06-04 18:59:17.000 +03:00 [INF] Executing endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 18:59:17.077 +03:00 [INF] Route matched with {action = "UploadSwiftFile", controller = "Swift"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UploadSwiftFile(Microsoft.AspNetCore.Http.IFormFile) on controller SwiftParserApp.Controllers.SwiftController (SwiftParserApp).
+2026-06-04 18:59:17.165 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-06-04 18:59:17.271 +03:00 [INF] Executed action SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp) in 171.3546ms
+2026-06-04 18:59:17.286 +03:00 [INF] Executed endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 18:59:17.297 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5093/api/Swift/upload - 400 null application/problem+json; charset=utf-8 320.5942ms
+2026-06-04 18:59:27.540 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5093/api/Swift/upload - multipart/form-data; boundary=----WebKitFormBoundaryxWHojGuXdnyRb4Uy 653
+2026-06-04 18:59:27.559 +03:00 [INF] CORS policy execution successful.
+2026-06-04 18:59:27.565 +03:00 [INF] Executing endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 18:59:27.571 +03:00 [INF] Route matched with {action = "UploadSwiftFile", controller = "Swift"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UploadSwiftFile(Microsoft.AspNetCore.Http.IFormFile) on controller SwiftParserApp.Controllers.SwiftController (SwiftParserApp).
+2026-06-04 18:59:27.607 +03:00 [INF] Обработка на файл: EXAMPLE.txt
+2026-06-04 18:59:27.676 +03:00 [INF] Успешно обработено и записано Swift съобщение: 160216270075956
+2026-06-04 18:59:27.683 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[SwiftParserApp.Models.Transaction, SwiftParserApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-04 18:59:27.720 +03:00 [INF] Executed action SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp) in 136.4944ms
+2026-06-04 18:59:27.727 +03:00 [INF] Executed endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 18:59:27.735 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5093/api/Swift/upload - 200 null application/json; charset=utf-8 197.2662ms
+2026-06-04 19:10:15.628 +03:00 [INF] Базата данни е инициализирана успешно.
+2026-06-04 19:10:15.789 +03:00 [INF] Now listening on: http://localhost:5093
+2026-06-04 19:10:15.794 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 19:10:15.797 +03:00 [INF] Hosting environment: Development
+2026-06-04 19:10:15.799 +03:00 [INF] Content root path: C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp
+2026-06-04 19:10:19.742 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/v1 - null null
+2026-06-04 19:10:19.827 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 19:10:20.227 +03:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-06-04 19:10:20.250 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 19:10:20.270 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/v1 - 200 624 text/html 531.5709ms
+2026-06-04 19:10:20.277 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - null null
+2026-06-04 19:10:20.310 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - null null
+2026-06-04 19:10:20.330 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 19:10:20.334 +03:00 [INF] CORS policy execution successful.
+2026-06-04 19:10:20.346 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 19:10:20.359 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:10:20.359 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:10:20.378 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 19:10:20.385 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - 200 1111 text/javascript 112.2341ms
+2026-06-04 19:10:20.417 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 19:10:20.426 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - 200 1012335 text/javascript 115.9728ms
+2026-06-04 19:10:20.766 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/openapi/v1.json - null null
+2026-06-04 19:10:20.803 +03:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 19:10:20.914 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - null null
+2026-06-04 19:10:20.931 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 19:10:20.940 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:10:20.952 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 19:10:20.966 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - 200 533 image/svg+xml 52.343ms
+2026-06-04 19:10:21.203 +03:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 19:10:21.240 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/openapi/v1.json - 200 null application/json;charset=utf-8 473.5443ms
+2026-06-04 19:10:32.508 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5093/api/Swift/upload - multipart/form-data; boundary=----WebKitFormBoundaryAT4VXKJgVkXvJ0IQ 653
+2026-06-04 19:10:32.524 +03:00 [INF] CORS policy execution successful.
+2026-06-04 19:10:32.531 +03:00 [INF] Executing endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 19:10:32.600 +03:00 [INF] Route matched with {action = "UploadSwiftFile", controller = "Swift"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UploadSwiftFile(Microsoft.AspNetCore.Http.IFormFile) on controller SwiftParserApp.Controllers.SwiftController (SwiftParserApp).
+2026-06-04 19:10:32.732 +03:00 [INF] Обработка на файл: EXAMPLE.txt
+2026-06-04 19:10:32.797 +03:00 [INF] Успешно обработено и записано Swift съобщение: 160216270075956
+2026-06-04 19:10:32.814 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[SwiftParserApp.Models.Transaction, SwiftParserApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-04 19:10:32.860 +03:00 [INF] Executed action SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp) in 241.2767ms
+2026-06-04 19:10:32.878 +03:00 [INF] Executed endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 19:10:32.894 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5093/api/Swift/upload - 200 null application/json; charset=utf-8 386.5196ms
+2026-06-04 19:22:28.713 +03:00 [INF] Базата данни е инициализирана успешно.
+2026-06-04 19:22:28.886 +03:00 [INF] Now listening on: http://localhost:5093
+2026-06-04 19:22:28.891 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 19:22:28.893 +03:00 [INF] Hosting environment: Development
+2026-06-04 19:22:28.894 +03:00 [INF] Content root path: C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp
+2026-06-04 19:22:33.560 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/v1 - null null
+2026-06-04 19:22:33.678 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 19:22:34.052 +03:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-06-04 19:22:34.072 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 19:22:34.094 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/v1 - 200 624 text/html 539.2108ms
+2026-06-04 19:22:34.098 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - null null
+2026-06-04 19:22:34.129 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - null null
+2026-06-04 19:22:34.155 +03:00 [INF] CORS policy execution successful.
+2026-06-04 19:22:34.162 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 19:22:34.167 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 19:22:34.190 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:22:34.190 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:22:34.209 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 19:22:34.216 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - 200 1111 text/javascript 120.9271ms
+2026-06-04 19:22:34.255 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 19:22:34.264 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - 200 1012335 text/javascript 134.2795ms
+2026-06-04 19:22:34.667 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/openapi/v1.json - null null
+2026-06-04 19:22:34.690 +03:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 19:22:34.815 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - null null
+2026-06-04 19:22:34.830 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 19:22:34.840 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:22:34.848 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 19:22:34.859 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - 200 533 image/svg+xml 44.158ms
+2026-06-04 19:22:35.101 +03:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 19:22:35.109 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/openapi/v1.json - 200 null application/json;charset=utf-8 442.2909ms
+2026-06-04 19:22:42.624 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5093/api/Swift/upload - multipart/form-data; boundary=----WebKitFormBoundarycu9qMcEAHbB9XYH0 653
+2026-06-04 19:22:42.673 +03:00 [INF] CORS policy execution successful.
+2026-06-04 19:22:42.684 +03:00 [INF] Executing endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 19:22:42.756 +03:00 [INF] Route matched with {action = "UploadSwiftFile", controller = "Swift"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UploadSwiftFile(Microsoft.AspNetCore.Http.IFormFile) on controller SwiftParserApp.Controllers.SwiftController (SwiftParserApp).
+2026-06-04 19:22:42.839 +03:00 [INF] Обработка на файл: EXAMPLE.txt
+2026-06-04 19:22:42.884 +03:00 [ERR] Грешка при обработката на Swift файла.
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'table Transactions has no column named SenderDetails'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteNonQuery()
+   at SwiftParserApp.Data.DatabaseContext.SaveTransaction(Transaction transaction) in C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp\Data\DatabaseContext.cs:line 50
+   at SwiftParserApp.Controllers.SwiftController.UploadSwiftFile(IFormFile file) in C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp\Controllers\SwiftController.cs:line 36
+2026-06-04 19:22:43.007 +03:00 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-06-04 19:22:43.040 +03:00 [INF] Executed action SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp) in 254.9782ms
+2026-06-04 19:22:43.063 +03:00 [INF] Executed endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 19:22:43.079 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5093/api/Swift/upload - 500 null text/plain; charset=utf-8 454.2175ms
+2026-06-04 19:24:43.602 +03:00 [INF] Application is shutting down...
+2026-06-04 19:24:48.449 +03:00 [INF] Базата данни е инициализирана успешно.
+2026-06-04 19:24:48.613 +03:00 [INF] Now listening on: http://localhost:5093
+2026-06-04 19:24:48.619 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 19:24:48.620 +03:00 [INF] Hosting environment: Development
+2026-06-04 19:24:48.622 +03:00 [INF] Content root path: C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp
+2026-06-04 19:24:52.465 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/v1 - null null
+2026-06-04 19:24:52.580 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 19:24:52.921 +03:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-06-04 19:24:52.949 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 19:24:52.965 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/v1 - 200 624 text/html 507.566ms
+2026-06-04 19:24:52.979 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - null null
+2026-06-04 19:24:53.002 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - null null
+2026-06-04 19:24:53.023 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 19:24:53.026 +03:00 [INF] CORS policy execution successful.
+2026-06-04 19:24:53.036 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 19:24:53.051 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:24:53.051 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:24:53.070 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 19:24:53.081 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - 200 1111 text/javascript 105.324ms
+2026-06-04 19:24:53.122 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 19:24:53.131 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - 200 1012335 text/javascript 128.3018ms
+2026-06-04 19:24:53.205 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/openapi/v1.json - null null
+2026-06-04 19:24:53.224 +03:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 19:24:53.283 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - null null
+2026-06-04 19:24:53.304 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 19:24:53.315 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:24:53.324 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 19:24:53.334 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - 200 533 image/svg+xml 50.7124ms
+2026-06-04 19:24:53.603 +03:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 19:24:53.633 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/openapi/v1.json - 200 null application/json;charset=utf-8 427.9595ms
+2026-06-04 19:25:00.482 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5093/api/Swift/upload - multipart/form-data; boundary=----WebKitFormBoundarytdoUcNPDwbv3oB0C 653
+2026-06-04 19:25:00.522 +03:00 [INF] CORS policy execution successful.
+2026-06-04 19:25:00.537 +03:00 [INF] Executing endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 19:25:00.609 +03:00 [INF] Route matched with {action = "UploadSwiftFile", controller = "Swift"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UploadSwiftFile(Microsoft.AspNetCore.Http.IFormFile) on controller SwiftParserApp.Controllers.SwiftController (SwiftParserApp).
+2026-06-04 19:25:00.684 +03:00 [INF] Обработка на файл: EXAMPLE.txt
+2026-06-04 19:25:00.719 +03:00 [ERR] Грешка при обработката на Swift файла.
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'table Transactions has no column named SenderNameAndAddress'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteNonQuery()
+   at SwiftParserApp.Data.DatabaseContext.SaveTransaction(Transaction transaction) in C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp\Data\DatabaseContext.cs:line 50
+   at SwiftParserApp.Controllers.SwiftController.UploadSwiftFile(IFormFile file) in C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp\Controllers\SwiftController.cs:line 36
+2026-06-04 19:25:00.817 +03:00 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-06-04 19:25:00.847 +03:00 [INF] Executed action SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp) in 215.4445ms
+2026-06-04 19:25:00.867 +03:00 [INF] Executed endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 19:25:00.886 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5093/api/Swift/upload - 500 null text/plain; charset=utf-8 403.2111ms
+2026-06-04 19:29:32.612 +03:00 [INF] Базата данни е инициализирана успешно.
+2026-06-04 19:29:32.728 +03:00 [INF] Now listening on: http://localhost:5093
+2026-06-04 19:29:32.733 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 19:29:32.734 +03:00 [INF] Hosting environment: Development
+2026-06-04 19:29:32.735 +03:00 [INF] Content root path: C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp
+2026-06-04 19:29:38.307 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/v1 - null null
+2026-06-04 19:29:38.380 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 19:29:38.620 +03:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-06-04 19:29:38.630 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 19:29:38.647 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - null null
+2026-06-04 19:29:38.654 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/v1 - 200 624 text/html 350.7752ms
+2026-06-04 19:29:38.693 +03:00 [INF] CORS policy execution successful.
+2026-06-04 19:29:38.702 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - null null
+2026-06-04 19:29:38.703 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 19:29:38.729 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 19:29:38.741 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:29:38.741 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:29:38.756 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 19:29:38.761 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - 200 1111 text/javascript 114.1648ms
+2026-06-04 19:29:38.787 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 19:29:38.792 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - 200 1012335 text/javascript 89.7651ms
+2026-06-04 19:29:39.032 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/openapi/v1.json - null null
+2026-06-04 19:29:39.062 +03:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 19:29:39.105 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - null null
+2026-06-04 19:29:39.119 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 19:29:39.125 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:29:39.131 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 19:29:39.136 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - 200 533 image/svg+xml 31.3945ms
+2026-06-04 19:29:39.345 +03:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 19:29:39.356 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/openapi/v1.json - 200 null application/json;charset=utf-8 323.8514ms
+2026-06-04 19:29:46.971 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5093/api/Swift/upload - multipart/form-data; boundary=----WebKitFormBoundaryoqAt4UzsGXgsmeKs 653
+2026-06-04 19:29:47.012 +03:00 [INF] CORS policy execution successful.
+2026-06-04 19:29:47.016 +03:00 [INF] Executing endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 19:29:47.087 +03:00 [INF] Route matched with {action = "UploadSwiftFile", controller = "Swift"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UploadSwiftFile(Microsoft.AspNetCore.Http.IFormFile) on controller SwiftParserApp.Controllers.SwiftController (SwiftParserApp).
+2026-06-04 19:29:47.238 +03:00 [INF] Обработка на файл: EXAMPLE.txt
+2026-06-04 19:29:47.327 +03:00 [ERR] Грешка при обработката на Swift файла.
+System.InvalidOperationException: Must add values for the following parameters: @Reference, @Amount, @Currency, @SenderAccount, @ReceiverAccount
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteNonQuery()
+   at SwiftParserApp.Data.DatabaseContext.SaveTransaction(Transaction transaction) in C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp\Data\DatabaseContext.cs:line 48
+   at SwiftParserApp.Controllers.SwiftController.UploadSwiftFile(IFormFile file) in C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp\Controllers\SwiftController.cs:line 36
+2026-06-04 19:29:47.483 +03:00 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-06-04 19:29:47.498 +03:00 [INF] Executed action SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp) in 376.3944ms
+2026-06-04 19:29:47.503 +03:00 [INF] Executed endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 19:29:47.515 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5093/api/Swift/upload - 500 null text/plain; charset=utf-8 543.7899ms
+2026-06-04 19:30:22.310 +03:00 [INF] Application is shutting down...
+2026-06-04 19:30:26.066 +03:00 [INF] Базата данни е инициализирана успешно.
+2026-06-04 19:30:26.180 +03:00 [INF] Now listening on: http://localhost:5093
+2026-06-04 19:30:26.185 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 19:30:26.186 +03:00 [INF] Hosting environment: Development
+2026-06-04 19:30:26.187 +03:00 [INF] Content root path: C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp
+2026-06-04 19:30:35.035 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/v1 - null null
+2026-06-04 19:30:35.104 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 19:30:35.338 +03:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-06-04 19:30:35.360 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 19:30:35.379 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/v1 - 200 624 text/html 347.6197ms
+2026-06-04 19:30:35.379 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - null null
+2026-06-04 19:30:35.408 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - null null
+2026-06-04 19:30:35.422 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 19:30:35.428 +03:00 [INF] CORS policy execution successful.
+2026-06-04 19:30:35.434 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 19:30:35.444 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:30:35.444 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:30:35.458 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 19:30:35.462 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - 200 1111 text/javascript 83.251ms
+2026-06-04 19:30:35.485 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 19:30:35.489 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - 200 1012335 text/javascript 81.178ms
+2026-06-04 19:30:35.540 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/openapi/v1.json - null null
+2026-06-04 19:30:35.552 +03:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 19:30:35.598 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - null null
+2026-06-04 19:30:35.603 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 19:30:35.607 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:30:35.611 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 19:30:35.616 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - 200 533 image/svg+xml 17.8262ms
+2026-06-04 19:30:35.814 +03:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 19:30:35.821 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/openapi/v1.json - 200 null application/json;charset=utf-8 280.3823ms
+2026-06-04 19:30:42.768 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5093/api/Swift/upload - multipart/form-data; boundary=----WebKitFormBoundarymbvAE5lGCb9LmOlp 653
+2026-06-04 19:30:42.789 +03:00 [INF] CORS policy execution successful.
+2026-06-04 19:30:42.795 +03:00 [INF] Executing endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 19:30:42.852 +03:00 [INF] Route matched with {action = "UploadSwiftFile", controller = "Swift"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UploadSwiftFile(Microsoft.AspNetCore.Http.IFormFile) on controller SwiftParserApp.Controllers.SwiftController (SwiftParserApp).
+2026-06-04 19:30:42.916 +03:00 [INF] Обработка на файл: EXAMPLE.txt
+2026-06-04 19:30:42.950 +03:00 [ERR] Грешка при обработката на Swift файла.
+System.InvalidOperationException: Must add values for the following parameters: @Reference, @Amount, @Currency, @SenderAccount, @ReceiverAccount
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteNonQuery()
+   at SwiftParserApp.Data.DatabaseContext.SaveTransaction(Transaction transaction) in C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp\Data\DatabaseContext.cs:line 48
+   at SwiftParserApp.Controllers.SwiftController.UploadSwiftFile(IFormFile file) in C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp\Controllers\SwiftController.cs:line 36
+2026-06-04 19:30:42.996 +03:00 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-06-04 19:30:43.008 +03:00 [INF] Executed action SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp) in 140.4818ms
+2026-06-04 19:30:43.011 +03:00 [INF] Executed endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 19:30:43.018 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5093/api/Swift/upload - 500 null text/plain; charset=utf-8 249.6382ms
+2026-06-04 19:31:42.883 +03:00 [INF] Базата данни е инициализирана успешно.
+2026-06-04 19:31:43.007 +03:00 [INF] Now listening on: http://localhost:5093
+2026-06-04 19:31:43.011 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 19:31:43.012 +03:00 [INF] Hosting environment: Development
+2026-06-04 19:31:43.013 +03:00 [INF] Content root path: C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp
+2026-06-04 19:31:46.867 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/v1 - null null
+2026-06-04 19:31:46.945 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 19:31:47.238 +03:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-06-04 19:31:47.252 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 19:31:47.270 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/v1 - 200 624 text/html 406.7482ms
+2026-06-04 19:31:47.272 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - null null
+2026-06-04 19:31:47.296 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - null null
+2026-06-04 19:31:47.316 +03:00 [INF] CORS policy execution successful.
+2026-06-04 19:31:47.321 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 19:31:47.325 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 19:31:47.341 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:31:47.341 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:31:47.359 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 19:31:47.363 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - 200 1111 text/javascript 93.2242ms
+2026-06-04 19:31:47.391 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 19:31:47.396 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - 200 1012335 text/javascript 99.5404ms
+2026-06-04 19:31:47.447 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/openapi/v1.json - null null
+2026-06-04 19:31:47.460 +03:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 19:31:47.504 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - null null
+2026-06-04 19:31:47.518 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 19:31:47.526 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:31:47.535 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 19:31:47.541 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - 200 533 image/svg+xml 36.456ms
+2026-06-04 19:31:47.728 +03:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 19:31:47.734 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/openapi/v1.json - 200 null application/json;charset=utf-8 286.119ms
+2026-06-04 19:31:54.037 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5093/api/Swift/upload - multipart/form-data; boundary=----WebKitFormBoundaryTT7jAWZA99YzyqIo 653
+2026-06-04 19:31:54.073 +03:00 [INF] CORS policy execution successful.
+2026-06-04 19:31:54.081 +03:00 [INF] Executing endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 19:31:54.132 +03:00 [INF] Route matched with {action = "UploadSwiftFile", controller = "Swift"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UploadSwiftFile(Microsoft.AspNetCore.Http.IFormFile) on controller SwiftParserApp.Controllers.SwiftController (SwiftParserApp).
+2026-06-04 19:31:54.193 +03:00 [INF] Обработка на файл: EXAMPLE.txt
+2026-06-04 19:31:54.264 +03:00 [INF] Успешно обработено и записано Swift съобщение: 160216270075956
+2026-06-04 19:31:54.281 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[SwiftParserApp.Models.Transaction, SwiftParserApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-04 19:31:54.318 +03:00 [INF] Executed action SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp) in 164.1374ms
+2026-06-04 19:31:54.323 +03:00 [INF] Executed endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 19:31:54.330 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5093/api/Swift/upload - 200 null application/json; charset=utf-8 293.0008ms
+2026-06-04 19:55:52.338 +03:00 [INF] Базата данни е инициализирана успешно.
+2026-06-04 19:55:52.463 +03:00 [INF] Now listening on: http://localhost:5093
+2026-06-04 19:55:52.467 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 19:55:52.468 +03:00 [INF] Hosting environment: Development
+2026-06-04 19:55:52.468 +03:00 [INF] Content root path: C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp
+2026-06-04 19:56:04.828 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/v1 - null null
+2026-06-04 19:56:04.898 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 19:56:05.163 +03:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-06-04 19:56:05.174 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 19:56:05.184 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/v1 - 200 624 text/html 359.2118ms
+2026-06-04 19:56:05.188 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - null null
+2026-06-04 19:56:05.199 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - null null
+2026-06-04 19:56:05.213 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 19:56:05.215 +03:00 [INF] CORS policy execution successful.
+2026-06-04 19:56:05.220 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 19:56:05.231 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:56:05.231 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:56:05.241 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 19:56:05.245 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - 200 1111 text/javascript 58.5223ms
+2026-06-04 19:56:05.279 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 19:56:05.287 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - 200 1012335 text/javascript 87.1257ms
+2026-06-04 19:56:05.550 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/openapi/v1.json - null null
+2026-06-04 19:56:05.572 +03:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 19:56:05.754 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - null null
+2026-06-04 19:56:05.775 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 19:56:05.786 +03:00 [INF] Sending file with download name ''.
+2026-06-04 19:56:05.794 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 19:56:05.803 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - 200 533 image/svg+xml 48.5096ms
+2026-06-04 19:56:05.874 +03:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 19:56:05.879 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/openapi/v1.json - 200 null application/json;charset=utf-8 328.9758ms
+2026-06-04 19:56:11.897 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5093/api/Swift/upload - multipart/form-data; boundary=----WebKitFormBoundaryjejSYgOjgzwAdaG1 653
+2026-06-04 19:56:11.917 +03:00 [INF] CORS policy execution successful.
+2026-06-04 19:56:11.922 +03:00 [INF] Executing endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 19:56:11.971 +03:00 [INF] Route matched with {action = "UploadSwiftFile", controller = "Swift"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UploadSwiftFile(Microsoft.AspNetCore.Http.IFormFile) on controller SwiftParserApp.Controllers.SwiftController (SwiftParserApp).
+2026-06-04 19:56:12.024 +03:00 [INF] Обработка на файл: EXAMPLE.txt
+2026-06-04 19:56:12.058 +03:00 [INF] Успешно обработено и записано Swift съобщение: 160216270075956
+2026-06-04 19:56:12.068 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[SwiftParserApp.Models.Transaction, SwiftParserApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-04 19:56:12.101 +03:00 [INF] Executed action SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp) in 115.7195ms
+2026-06-04 19:56:12.106 +03:00 [INF] Executed endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 19:56:12.113 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5093/api/Swift/upload - 200 null application/json; charset=utf-8 215.7348ms
+2026-06-04 20:34:55.823 +03:00 [INF] Базата данни е инициализирана успешно.
+2026-06-04 20:34:55.937 +03:00 [INF] Now listening on: http://localhost:5093
+2026-06-04 20:34:55.941 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 20:34:55.942 +03:00 [INF] Hosting environment: Development
+2026-06-04 20:34:55.943 +03:00 [INF] Content root path: C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp
+2026-06-04 20:34:59.508 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/v1 - null null
+2026-06-04 20:34:59.578 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 20:34:59.959 +03:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-06-04 20:34:59.968 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-06-04 20:34:59.981 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/v1 - 200 624 text/html 474.8354ms
+2026-06-04 20:34:59.986 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - null null
+2026-06-04 20:34:59.999 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - null null
+2026-06-04 20:35:00.009 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 20:35:00.011 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 20:35:00.031 +03:00 [INF] Sending file with download name ''.
+2026-06-04 20:35:00.031 +03:00 [INF] Sending file with download name ''.
+2026-06-04 20:35:00.046 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-06-04 20:35:00.055 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.aspnetcore.js - 200 1111 text/javascript 71.2525ms
+2026-06-04 20:35:00.532 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-06-04 20:35:00.544 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/scalar.js - 200 1012335 text/javascript 544.9483ms
+2026-06-04 20:35:01.700 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - null null
+2026-06-04 20:35:01.751 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5093/openapi/v1.json - null null
+2026-06-04 20:35:01.778 +03:00 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 20:35:01.794 +03:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 20:35:01.800 +03:00 [INF] Sending file with download name ''.
+2026-06-04 20:35:01.812 +03:00 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-06-04 20:35:01.815 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/scalar/favicon.svg - 200 533 image/svg+xml 114.4056ms
+2026-06-04 20:35:02.107 +03:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-06-04 20:35:02.110 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5093/openapi/v1.json - 200 null application/json;charset=utf-8 359.3126ms
+2026-06-04 20:35:08.586 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5093/api/Swift/upload - multipart/form-data; boundary=----WebKitFormBoundarynx9hi8S7yXSamJHi 653
+2026-06-04 20:35:08.607 +03:00 [INF] Executing endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 20:35:08.686 +03:00 [INF] Route matched with {action = "UploadSwiftFile", controller = "Swift"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UploadSwiftFile(Microsoft.AspNetCore.Http.IFormFile) on controller SwiftParserApp.Controllers.SwiftController (SwiftParserApp).
+2026-06-04 20:35:08.747 +03:00 [INF] Обработка на файл: EXAMPLE.txt
+2026-06-04 20:35:08.786 +03:00 [INF] Успешно обработено и записано Swift съобщение: 160216270075956
+2026-06-04 20:35:08.797 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[SwiftParserApp.Models.Transaction, SwiftParserApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-04 20:35:08.838 +03:00 [INF] Executed action SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp) in 136.6571ms
+2026-06-04 20:35:08.847 +03:00 [INF] Executed endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 20:35:08.856 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5093/api/Swift/upload - 200 null application/json; charset=utf-8 269.7761ms
+2026-06-04 20:35:13.853 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5093/api/Swift/upload - multipart/form-data; boundary=----WebKitFormBoundary4yzedyGLAb3pBcZK 44
+2026-06-04 20:35:13.881 +03:00 [INF] Executing endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 20:35:13.888 +03:00 [INF] Route matched with {action = "UploadSwiftFile", controller = "Swift"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UploadSwiftFile(Microsoft.AspNetCore.Http.IFormFile) on controller SwiftParserApp.Controllers.SwiftController (SwiftParserApp).
+2026-06-04 20:35:13.909 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-06-04 20:35:13.953 +03:00 [INF] Executed action SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp) in 50.8498ms
+2026-06-04 20:35:13.959 +03:00 [INF] Executed endpoint 'SwiftParserApp.Controllers.SwiftController.UploadSwiftFile (SwiftParserApp)'
+2026-06-04 20:35:13.967 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5093/api/Swift/upload - 400 null application/problem+json; charset=utf-8 113.4478ms

@@ -1,0 +1,32 @@
+2026-06-04 18:54:57.114 +03:00 [INF] Базата данни е инициализирана успешно.
+2026-06-04 18:54:57.355 +03:00 [INF] Request starting HTTP/2 GET https://localhost:44378/index.html - null null
+2026-06-04 18:54:57.371 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 18:54:57.372 +03:00 [INF] Hosting environment: Development
+2026-06-04 18:54:57.372 +03:00 [INF] Content root path: C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp
+2026-06-04 18:54:57.465 +03:00 [INF] Request finished HTTP/2 GET https://localhost:44378/index.html - 404 null null 119.0782ms
+2026-06-04 18:54:57.469 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44378/index.html, Response status code: 404
+2026-06-04 18:54:59.798 +03:00 [INF] Request starting HTTP/2 GET https://localhost:44378/index.html - null null
+2026-06-04 18:54:59.813 +03:00 [INF] Request finished HTTP/2 GET https://localhost:44378/index.html - 404 null null 16.917ms
+2026-06-04 18:54:59.814 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44378/index.html, Response status code: 404
+2026-06-04 18:54:59.971 +03:00 [INF] Request starting HTTP/2 GET https://localhost:44378/index.html - null null
+2026-06-04 18:54:59.978 +03:00 [INF] Request finished HTTP/2 GET https://localhost:44378/index.html - 404 null null 6.841ms
+2026-06-04 18:54:59.978 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44378/index.html, Response status code: 404
+2026-06-04 18:55:00.153 +03:00 [INF] Request starting HTTP/2 GET https://localhost:44378/index.html - null null
+2026-06-04 18:55:00.157 +03:00 [INF] Request finished HTTP/2 GET https://localhost:44378/index.html - 404 null null 3.91ms
+2026-06-04 18:55:00.158 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44378/index.html, Response status code: 404
+2026-06-04 18:55:00.356 +03:00 [INF] Request starting HTTP/2 GET https://localhost:44378/index.html - null null
+2026-06-04 18:55:00.360 +03:00 [INF] Request finished HTTP/2 GET https://localhost:44378/index.html - 404 null null 4.483ms
+2026-06-04 18:55:00.361 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44378/index.html, Response status code: 404
+2026-06-04 18:55:00.578 +03:00 [INF] Request starting HTTP/2 GET https://localhost:44378/index.html - null null
+2026-06-04 18:55:00.582 +03:00 [INF] Request finished HTTP/2 GET https://localhost:44378/index.html - 404 null null 3.9419ms
+2026-06-04 18:55:00.582 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44378/index.html, Response status code: 404
+2026-06-04 18:55:54.310 +03:00 [INF] Базата данни е инициализирана успешно.
+2026-06-04 18:55:54.470 +03:00 [INF] Request starting HTTP/2 GET https://localhost:44378/index.html - null null
+2026-06-04 18:55:54.552 +03:00 [INF] Request finished HTTP/2 GET https://localhost:44378/index.html - 404 null null 90.5844ms
+2026-06-04 18:55:54.555 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44378/index.html, Response status code: 404
+2026-06-04 18:55:54.587 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 18:55:54.587 +03:00 [INF] Hosting environment: Development
+2026-06-04 18:55:54.587 +03:00 [INF] Content root path: C:\Users\viole\Projects\SwiftParserApp\SwiftParserApp
+2026-06-04 18:55:58.238 +03:00 [INF] Request starting HTTP/2 GET https://localhost:44378/index.html - null null
+2026-06-04 18:55:58.255 +03:00 [INF] Request finished HTTP/2 GET https://localhost:44378/index.html - 404 null null 18.4834ms
+2026-06-04 18:55:58.256 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44378/index.html, Response status code: 404

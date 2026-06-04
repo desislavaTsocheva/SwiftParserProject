@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\viole\\Projects\\SwiftParserApp\\SwiftParserApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8553439B-0433-BA61-6727-F135A4917AD9}|SwiftParserApp.csproj|c:\\users\\viole\\projects\\swiftparserapp\\swiftparserapp\\data\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8553439B-0433-BA61-6727-F135A4917AD9}|SwiftParserApp.csproj|solutionrelative:data\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8553439B-0433-BA61-6727-F135A4917AD9}|SwiftParserApp.csproj|c:\\users\\viole\\projects\\swiftparserapp\\swiftparserapp\\controllers\\swiftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8553439B-0433-BA61-6727-F135A4917AD9}|SwiftParserApp.csproj|solutionrelative:controllers\\swiftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7243A00F-4C77-4550-888D-69C3A36E3E3A}|..\\ProjectTests\\ProjectTests.csproj|c:\\users\\viole\\projects\\swiftparserapp\\projecttests\\swiftparsertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8553439B-0433-BA61-6727-F135A4917AD9}|SwiftParserApp.csproj|c:\\users\\viole\\projects\\swiftparserapp\\swiftparserapp\\services\\swiftparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8553439B-0433-BA61-6727-F135A4917AD9}|SwiftParserApp.csproj|solutionrelative:services\\swiftparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8553439B-0433-BA61-6727-F135A4917AD9}|SwiftParserApp.csproj|c:\\users\\viole\\projects\\swiftparserapp\\swiftparserapp\\services\\iswiftparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8553439B-0433-BA61-6727-F135A4917AD9}|SwiftParserApp.csproj|solutionrelative:services\\iswiftparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8553439B-0433-BA61-6727-F135A4917AD9}|SwiftParserApp.csproj|c:\\users\\viole\\projects\\swiftparserapp\\swiftparserapp\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8553439B-0433-BA61-6727-F135A4917AD9}|SwiftParserApp.csproj|solutionrelative:models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8553439B-0433-BA61-6727-F135A4917AD9}|SwiftParserApp.csproj|c:\\users\\viole\\projects\\swiftparserapp\\swiftparserapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8553439B-0433-BA61-6727-F135A4917AD9}|SwiftParserApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7243A00F-4C77-4550-888D-69C3A36E3E3A}|..\\ProjectTests\\ProjectTests.csproj|c:\\users\\viole\\projects\\swiftparserapp\\projecttests\\projecttests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SwiftParser.cs",
+              "DocumentMoniker": "C:\\Users\\viole\\Projects\\SwiftParserApp\\SwiftParserApp\\Services\\SwiftParser.cs",
+              "RelativeDocumentMoniker": "Services\\SwiftParser.cs",
+              "ToolTip": "C:\\Users\\viole\\Projects\\SwiftParserApp\\SwiftParserApp\\Services\\SwiftParser.cs",
+              "RelativeToolTip": "Services\\SwiftParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:03:21.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ISwiftParser.cs",
+              "DocumentMoniker": "C:\\Users\\viole\\Projects\\SwiftParserApp\\SwiftParserApp\\Services\\ISwiftParser.cs",
+              "RelativeDocumentMoniker": "Services\\ISwiftParser.cs",
+              "ToolTip": "C:\\Users\\viole\\Projects\\SwiftParserApp\\SwiftParserApp\\Services\\ISwiftParser.cs",
+              "RelativeToolTip": "Services\\ISwiftParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:03:15.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\viole\\Projects\\SwiftParserApp\\SwiftParserApp\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\viole\\Projects\\SwiftParserApp\\SwiftParserApp\\Models\\Transaction.cs",
+              "RelativeToolTip": "Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:03:10.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseContext.cs",
+              "DocumentMoniker": "C:\\Users\\viole\\Projects\\SwiftParserApp\\SwiftParserApp\\Data\\DatabaseContext.cs",
+              "RelativeDocumentMoniker": "Data\\DatabaseContext.cs",
+              "ToolTip": "C:\\Users\\viole\\Projects\\SwiftParserApp\\SwiftParserApp\\Data\\DatabaseContext.cs",
+              "RelativeToolTip": "Data\\DatabaseContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:03:03.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SwiftController.cs",
+              "DocumentMoniker": "C:\\Users\\viole\\Projects\\SwiftParserApp\\SwiftParserApp\\Controllers\\SwiftController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SwiftController.cs",
+              "ToolTip": "C:\\Users\\viole\\Projects\\SwiftParserApp\\SwiftParserApp\\Controllers\\SwiftController.cs",
+              "RelativeToolTip": "Controllers\\SwiftController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:01:15.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SwiftParserTests.cs",
+              "DocumentMoniker": "C:\\Users\\viole\\Projects\\SwiftParserApp\\ProjectTests\\SwiftParserTests.cs",
+              "RelativeDocumentMoniker": "..\\ProjectTests\\SwiftParserTests.cs",
+              "ToolTip": "C:\\Users\\viole\\Projects\\SwiftParserApp\\ProjectTests\\SwiftParserTests.cs",
+              "RelativeToolTip": "..\\ProjectTests\\SwiftParserTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T15:57:59.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viole\\Projects\\SwiftParserApp\\SwiftParserApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\viole\\Projects\\SwiftParserApp\\SwiftParserApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T15:48:26.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProjectTests",
+              "DocumentMoniker": "C:\\Users\\viole\\Projects\\SwiftParserApp\\ProjectTests\\ProjectTests.csproj",
+              "RelativeDocumentMoniker": "..\\ProjectTests\\ProjectTests.csproj",
+              "ToolTip": "C:\\Users\\viole\\Projects\\SwiftParserApp\\ProjectTests\\ProjectTests.csproj",
+              "RelativeToolTip": "..\\ProjectTests\\ProjectTests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-04T15:57:56.936Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

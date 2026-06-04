@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../ProjectTests/ProjectTests.csproj" Id="7243a00f-4c77-4550-888d-69c3a36e3e3a" />
+  <Project Path="SwiftParserApp.csproj" />
+</Solution>
