@@ -40,6 +40,7 @@ dotnet run
 
 ### 2. След стартиране на проекта отворете в браузъра
 
-```http://localhost:5093/scalar/v1
+```bash
+http://localhost:5093/scalar/v1
 
 ```
